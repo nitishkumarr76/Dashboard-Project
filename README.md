@@ -29,5 +29,3 @@ KPI formatting & advanced measures
 ✔ Interactive Visuals
 Donut charts, bar charts, line charts, KPIs, maps
 Slicers for Ship Mode and Category
-
-Drill-down for better user exploration
